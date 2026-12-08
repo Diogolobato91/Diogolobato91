@@ -18,9 +18,11 @@ Desenvolvedor Web construindo interfaces modernas, landing pages e aplicações 
 
 ### 🚀 Projetos em Destaque
 
+- **[Credenciamento — Seminário CBMPA / DGSCI](https://github.com/Diogolobato91/credenciamento-seminario-cbmpa)**
+  Sistema de check-in e credenciamento de participantes para o Seminário de Segurança Contra Incêndio e Emergências 2026 (CBMPA/DGSCI), com `React`, `TanStack Start`, `TypeScript` e `Supabase`.
 - **[Dra. Juliane Santos — Veterinária Domiciliar](https://github.com/Diogolobato91/juliane-vet)** ([Acessar site](https://juliane-vet.vercel.app))
   Landing page responsiva desenvolvida com `React`, `Vite` e `Tailwind CSS`.
-- **[EFM Black Friday](https://github.com/Diogolobato91/efm-black-friday)**
+- **[EFM Black Friday](https://github.com/Diogolobato91/efm-black-friday)** ([Acessar site](https://efm-black-friday.netlify.app/))
   Landing page de campanha para a EFM Languages com comparativo de planos, atendimento via WhatsApp e testes automatizados.
 - **[EcoChain Frontend](https://github.com/Diogolobato91/ecochain-frontend)**
   Interface web da plataforma de certificados EcoChain desenvolvida com `React` e `Tailwind CSS`.
