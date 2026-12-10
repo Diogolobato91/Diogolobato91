@@ -24,8 +24,6 @@ Desenvolvedor Web construindo interfaces modernas, landing pages e aplicações 
   Landing page responsiva desenvolvida com `React`, `Vite` e `Tailwind CSS`.
 - **[EFM Black Friday](https://github.com/Diogolobato91/efm-black-friday)** ([Acessar site](https://efm-black-friday.netlify.app/))
   Landing page de campanha para a EFM Languages com comparativo de planos, atendimento via WhatsApp e testes automatizados.
-- **[EcoChain Frontend](https://github.com/Diogolobato91/ecochain-frontend)**
-  Interface web da plataforma de certificados EcoChain desenvolvida com `React` e `Tailwind CSS`.
 
 ---
 
