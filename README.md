@@ -20,7 +20,7 @@ Desenvolvedor Fullstack construindo interfaces modernas, integrações com **API
 
 ### 🚀 Projetos em Destaque
 
-- **[Portfólio — Diogo Lobato](https://github.com/Diogolobato91/portfolio)** ([Acessar site](https://diogo-lobato.netlify.app))
+- **[Portfólio — Diogo Lobato](https://github.com/Diogolobato91/portfolio)** ([Acessar site](https://diogo-lobato.netlify.app)) ([Acessar site](https://diogo-lobato.netlify.app))
   Portfólio pessoal construído com `React`, `TypeScript`, `Vite` e `Tailwind CSS`, com animações de rolagem e identidade visual própria.
 - **[Credenciamento — Seminário CBMPA / DGSCI](https://github.com/Diogolobato91/credenciamento-seminario-cbmpa)**
   Sistema de check-in e credenciamento de participantes para o Seminário de Segurança Contra Incêndio e Emergências 2026 (CBMPA/DGSCI), com `React`, `TanStack Start`, `TypeScript` e `jsPDF`.
